@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI SIGNAL / 人工智能资讯编辑部</title>
+<style>
+    .shell{max-width:1480px!important;padding-left:42px!important;padding-right:42px!important}
+    .hero{padding-top:90px!important;padding-bottom:78px!important;position:relative}
+    .hero:after{content:'06';position:absolute;right:0;bottom:18px;font-size:150px;font-weight:900;letter-spacing:-.12em;color:#e8e8e4;z-index:-1}
+    h1 em{font-style:normal;color:#777}
+    .grid{grid-template-columns:repeat(12,1fr)!important}
+    .card{grid-column:span 4;border-top:3px solid var(--ink)}
+    .card:nth-child(1){grid-column:span 6;min-height:360px;background:var(--ink);color:#fff}
+    .card:nth-child(1) p,.card:nth-child(1) .meta,.card:nth-child(1) .verified{color:#c6c6c6}
+    .card:nth-child(1) .tag,.card:nth-child(1) .source{color:#fff}
+    .card:nth-child(1) .verified i{background:var(--accent)}
+    .card:nth-child(1) h3{font-size:32px;max-width:600px}
+    :root{--ink:#121212;--muted:#7d7d7d;--line:#dedede;--paper:#f5f5f2;--white:#fff;--accent:#b6ff3d}
+    *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;letter-spacing:-.02em}
+    a{color:inherit;text-decoration:none}.shell{max-width:1440px;margin:auto;padding:28px 34px 60px}.mast{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--ink);padding-bottom:18px}.brand{font-weight:800;letter-spacing:.1em;font-size:15px}.brand span{display:inline-block;width:8px;height:8px;background:var(--accent);border-radius:50%;margin-right:9px}.date{font-size:12px;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
+    .hero{display:grid;grid-template-columns:1.3fr .7fr;gap:40px;padding:78px 0 72px;border-bottom:1px solid var(--line)}h1{font-size:clamp(56px,8vw,126px);line-height:.88;letter-spacing:-.08em;margin:0;max-width:880px}.hero-note{align-self:end;border-left:2px solid var(--ink);padding:0 0 2px 20px;font-size:17px;line-height:1.65;max-width:330px}.hero-note b{font-size:12px;letter-spacing:.12em;display:block;margin-bottom:12px}
+    .toolbar{display:flex;justify-content:space-between;align-items:center;padding:25px 0 18px}.toolbar h2{font-size:13px;letter-spacing:.12em;margin:0}.filters{display:flex;gap:8px;flex-wrap:wrap}.filter{border:1px solid #c9c9c9;background:transparent;padding:8px 13px;border-radius:99px;font-size:12px;cursor:pointer}.filter.active,.filter:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:var(--white);min-height:310px;padding:24px;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px #00000012}.meta{display:flex;justify-content:space-between;gap:12px;font-size:11px;color:var(--muted);letter-spacing:.05em;text-transform:uppercase}.tag{color:var(--ink);font-weight:700}.card h3{font-size:23px;line-height:1.15;margin:40px 0 14px;letter-spacing:-.04em}.card p{font-size:14px;line-height:1.65;color:#555;margin:0}.card-foot{margin-top:auto;padding-top:30px;display:flex;justify-content:space-between;align-items:center;font-size:12px}.verified{display:flex;align-items:center;gap:6px;color:#3a3a3a}.verified i{display:block;width:7px;height:7px;background:var(--accent);border-radius:50%}.source{border-bottom:1px solid var(--ink);padding-bottom:2px}
+    .insight{margin-top:16px;background:var(--ink);color:#fff;padding:30px;display:grid;grid-template-columns:1fr 2fr;gap:30px}.insight .eyebrow{color:var(--accent);font-size:11px;letter-spacing:.12em}.insight h3{font-size:26px;line-height:1.1;margin:13px 0 0;letter-spacing:-.05em}.insight p{color:#c8c8c8;line-height:1.7;font-size:14px;margin:0;max-width:700px}.footer{display:flex;justify-content:space-between;border-top:1px solid var(--ink);margin-top:50px;padding-top:18px;font-size:11px;color:var(--muted);letter-spacing:.06em}
+    @media(max-width:850px){.shell{padding:20px!important}.hero{grid-template-columns:1fr;padding:54px 0!important}.hero-note{margin-top:20px}.grid{grid-template-columns:1fr!important}.card,.card:nth-child(1){grid-column:auto;min-height:300px}.card:nth-child(1) h3{font-size:27px}.toolbar{align-items:flex-start;gap:18px;flex-direction:column}.insight{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <header class="mast"><div class="brand"><span></span>AI SIGNAL / 人工智能资讯编辑部</div><div class="date">DAILY BRIEF · 2026.12.29</div></header>
+    <section class="hero"><h1>把噪音，<br><em>变成信号。</em></h1><div class="hero-note"><b>EDITOR'S NOTE / 01</b>收集来自 OpenAI、Google、Microsoft、Anthropic 及中国公开渠道的 AI 动态。每条资讯至少经过一个原始来源核对；二手观察会明确标注。</div></section>
+    <div class="toolbar"><h2>今日精选 · 06 条已核验</h2><nav class="filters"><button class="filter active" data-filter="all">全部</button><button class="filter" data-filter="海外">海外</button><button class="filter" data-filter="中国">中国</button><button class="filter" data-filter="治理">治理</button></nav></div>
+    <section class="grid" id="feed">
+      <article class="card" data-tags="海外"><div class="meta"><span class="tag">OPENAI</span><span>12.23 / 2026</span></div><h3>Voyager：向企业与研究者开放下一阶段 AI 能力试验</h3><p>OpenAI 宣布 Voyager 计划，邀请企业和研究者提前体验前沿能力，并围绕长期难题共同开发解决方案。</p><div class="card-foot"><span class="verified"><i></i>官方发布</span><a class="source" href="https://openai.com/news/?display=list" target="_blank">OpenAI News ↗</a></div></article>
+      <article class="card" data-tags="海外"><div class="meta"><span class="tag">GOOGLE DEEPMIND</span><span>近期</span></div><h3>给 AI Agent 加上实时安全监督：让行动先被检查</h3><p>Google DeepMind 介绍内置安全监督 Agent，可在执行前检查代理行为；官方称在测试中显著降低提示注入成功率。</p><div class="card-foot"><span class="verified"><i></i>官方博客</span><a class="source" href="https://deepmind.google/blog/" target="_blank">DeepMind Blog ↗</a></div></article>
+      <article class="card" data-tags="治理 海外"><div class="meta"><span class="tag">MICROSOFT</span><span>12.08 / 2026</span></div><h3>微软呼吁加速 AI 安全立法与国际协作</h3><p>微软公开表示，应推动更全面的 AI 安全法律，并加强跨国合作；同时披露统一的 AI 可观测与控制平台方向。</p><div class="card-foot"><span class="verified"><i></i>官方博客</span><a class="source" href="https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/" target="_blank">Microsoft Blog ↗</a></div></article>
+      <article class="card" data-tags="治理 海外"><div class="meta"><span class="tag">ANTHROPIC</span><span>12.10 / 2026</span></div><h3>更新 AI 对齐与自动化研发风险评估</h3><p>Anthropic 更新风险报告，聚焦失控风险与 AI 自动化研发风险；另启动扩展版网络安全验证计划。</p><div class="card-foot"><span class="verified"><i></i>官方公告</span><a class="source" href="https://www.anthropic.com/news/announcements" target="_blank">Anthropic News ↗</a></div></article>
+      <article class="card" data-tags="中国"><div class="meta"><span class="tag">TENCENT</span><span>近期</span></div><h3>WorkBuddy 企业任务量突破 90 亿次，混元 Hy4 将至</h3><p>腾讯云披露 WorkBuddy 已覆盖多个行业和中国 500 强企业；混元 Hy4 及 Hy4 Flash 计划强化长程任务与视觉理解。</p><div class="card-foot"><span class="verified"><i></i>官方新闻稿</span><a class="source" href="https://www.tencent.com/zh-cn/tencent-cloud-accelerates-international-growth-advances-enterprise-ai-and-expands-global-partnerships/" target="_blank">Tencent ↗</a></div></article>
+      <article class="card" data-tags="中国"><div class="meta"><span class="tag">WEIBO / 平台观察</span><span>10.19 / 2026</span></div><h3>微博内测 AI 总编 Agent：从热搜流量走向选题判断</h3><p>公开报道显示，微博将 AI 接入热点趋势和稀缺度分析，辅助创作者发现尚未充分讨论的事实与观点；目前仍处内测阶段。</p><div class="card-foot"><span class="verified"><i></i>二手报道核验</span><a class="source" href="https://finance.sina.com.cn/wm/2026-10-19/doc-inivumaf7750915.shtml" target="_blank">Sina Finance ↗</a></div></article>
+    </section>
+    <section class="insight"><div><div class="eyebrow">SIGNAL / 01</div><h3>本期观察：AI 正从“模型发布”转向“系统治理”。</h3></div><p>本期 6 条信息里，安全监督、风险评估、立法协作与企业级落地占据主线。值得关注的变化是：能力本身仍在加速，但竞争焦点开始移向“能否被看见、被控制、被规模化使用”。</p></section>
+    <footer class="footer"><span>AI SIGNAL · PUBLIC SOURCES ONLY</span><span>每条资讯保留原始出处 · 内容仅作信息整理</span></footer>
+  </main>
+  <script>document.querySelectorAll('.filter').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));btn.classList.add('active');const f=btn.dataset.filter;document.querySelectorAll('.card').forEach(c=>c.style.display=f==='all'||c.dataset.tags.includes(f)?'flex':'none')}));</script>
+</body></html>
